@@ -4,7 +4,7 @@
 // Items that turned out to belong to 1, 2 or 4 Dec, or to November, go in `excluded`.
 window.DAY = {
   counts: '31 stories · 10 regions · 13 drawn scenes · every story sourced',
-  summary: '<b>Russia hits a Kyiv mall in daylight</b> · <b>Bitcoin crashes to a two-year low</b> · <b>UN: El Niño strongest on record</b> · India votes for an 850-seat house',
+  summary: '<b>Russia hits a Kyiv mall: 5 killed</b> · <b>Bitcoin at a two-year low</b> · <b>UN: El Niño strongest on record</b>',
   numbers: [
     { v: '5', ref: 1, t: 'killed at Kyiv shopping centre' },
     { v: '−13.7%', ref: 2, t: 'Bitcoin’s fall, to about $51,500' },
@@ -14,7 +14,7 @@ window.DAY = {
     { v: '3,915', ref: 8, t: 'Nepal flood missing declared dead' },
   ],
   stories: [
-    { scene: 'mallStrike', badge: '5 killed', sec: 'Ukraine · War', head: 'Russian strike hits a Kyiv shopping centre in daylight', deck: 'Five killed and 31 hurt at a mall in Obolon, on the third straight day of attacks on the capital.', why: 'Russia also hit bridges, rail and power in seven regions.', src: 'Kyiv city · Al Jazeera · AP', tag: 'CONFIRMED' },
+    { scene: 'mallStrike', badge: '5 killed', sec: 'Ukraine · War', head: 'Russian strike hits a Kyiv mall in daylight', deck: 'Five killed and 31 hurt at a mall in Obolon, on the third straight day of attacks on the capital.', why: 'Russia also hit bridges, rail and power in seven regions.', src: 'Kyiv city · Al Jazeera · AP', tag: 'CONFIRMED' },
     { scene: 'btcCrash', badge: '2-year low', sec: 'Global · Markets', head: 'Bitcoin plunges to its lowest since 2024', deck: 'Down 13.7% to about $51,500 as encryption warnings spook traders; $2bn of bets wiped out.', why: 'Cyber-security shares jumped 11–16% on the same fears.', src: 'Al Jazeera · France 24 · The Block', tag: 'CONFIRMED' },
     { scene: 'globeNino', badge: 'Strongest since 1950', sec: 'Climate · Weather', head: 'UN: this El Niño is the strongest on record', deck: 'WMO says it peaks in Dec–Jan at up to 3.8°C above normal and lasts to March.', why: '49 million more people could face hunger by end-2027.', src: 'WMO · France 24 · Dawn', tag: 'OFFICIAL' },
     { scene: 'parliament', badge: '177–65 vote', sec: 'India · Parliament', head: 'India’s upper house backs a bigger parliament', deck: 'Lok Sabha to grow to up to 850 seats.', src: 'AFP · Dawn', tag: 'OFFICIAL' },
