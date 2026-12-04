@@ -28,9 +28,7 @@
 
   /* story cards */
   .card { position: relative; background: #fffdf8; border: 1px solid #d6cbb6; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 1px 0 #e5dccb; }
-  .card .art { position: relative; overflow: hidden; background: #cfd8e3; flex: none; }
-  .row .card h2 { font-size: 17.5px; line-height: 20px; margin-top: 5px; }
-  .row p { display: none; }
+  .card .art { position: relative; overflow: hidden; background: #cfd8e3; }
   .card .art svg { display: block; width: 100%; height: 100%; }
   .card .no { position: absolute; left: 7px; top: 7px; width: 25px; height: 25px; border-radius: 50%; background: #14233f; color: #fff; font: 800 13px/25px 'Segoe UI', Arial; text-align: center; border: 2px solid #fff; }
   .card .badge { position: absolute; right: 7px; top: 7px; background: #c8322b; color: #fff; font: 800 13px/15px 'Segoe UI', Arial, sans-serif; padding: 4px 8px; border-radius: 2px; letter-spacing: .3px; box-shadow: 0 1px 2px rgba(0,0,0,.35); text-transform: uppercase; }
@@ -46,20 +44,20 @@
   .t-REPORTED { background: #b8741a; }
   .t-CLAIM { background: #fff; color: #b3261e; border: 1px dashed #b3261e; }
 
-  #leads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; height: 272px; }
-  #leads .art { height: 102px; }
-  #leads h2 { font-size: 24px; line-height: 26px; }
-  #leads p { font-size: 12.6px; line-height: 15px; }
+  #leads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; height: 246px; }
+  #leads .art { height: 120px; }
+  #leads h2 { font-size: 21px; line-height: 23px; }
+  #leads p { font-size: 12.6px; line-height: 15.5px; }
   #leads .badge { font-size: 15px; line-height: 17px; padding: 5px 10px; }
   #leads .no { width: 29px; height: 29px; font-size: 15px; line-height: 29px; }
   #leads .why { font: 400 11.4px/14px 'Segoe UI', Arial, sans-serif; color: #2f3644; margin-top: 4px; }
   #leads .why b { color: #b3261e; font-weight: 800; font-size: 10.5px; letter-spacing: .4px; }
 
-  .row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; height: 163px; margin-top: 6px; }
+  .row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; height: 176px; margin-top: 6px; }
   .row .art { height: 76px; }
 
   /* lower band */
-  #lower { display: grid; grid-template-columns: 262px 1fr; gap: 7px; margin-top: 6px; height: 176px; }
+  #lower { display: grid; grid-template-columns: 262px 1fr; gap: 7px; margin-top: 6px; height: 172px; }
   .panel { background: #fffdf8; border: 1px solid #d6cbb6; border-radius: 4px; overflow: hidden; position: relative; }
   .panel .hd { background: #14233f; color: #fff; font: 800 11.5px/20px 'Segoe UI', Arial, sans-serif; letter-spacing: .8px; padding: 0 9px; text-transform: uppercase; display: flex; justify-content: space-between; }
   .panel .hd span { color: #f3c14c; }
@@ -240,11 +238,10 @@ const SCENES = {
     (() => { const ys = [30, 26, 34, 28, 36, 40, 38, 52, 60, 56, 74, 88, 84, 104, 112]; let d = '', c = ''; ys.forEach((y, i) => { const x = 130 + i * 12.5; d += (i ? 'L' : 'M') + x + ' ' + y; const up = i && y < ys[i - 1]; c += rect(x - 3, Math.min(y, i ? ys[i - 1] : y) - 3, 6, Math.abs(y - (i ? ys[i - 1] : y)) + 6, up ? '#2fbf71' : '#e5484d'); }); return c + `<path d="${d}" fill="none" stroke="#ff6b6b" stroke-width="2"/><path d="${(130 + 14 * 12.5)} 112 l-10 -12 l14 0Z" fill="#ff6b6b"/>`; })() +
     `<g transform="translate(66 66)"><circle r="44" fill="#f7931a"/><circle r="36" fill="none" stroke="#ffc46b" stroke-width="2"/><text y="17" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="50" fill="#fff">₿</text></g>`,
 
-  navalBase: () => sky('s19', '#e9c99b', '#f6ead6') + rect(0, 84, W, 46, '#3c7a96') +
-    `<path d="M0 84 H96 V98 H0Z" fill="#c9b48e"/>` + rect(12, 58, 52, 26, '#d8cdb6') + rect(22, 46, 12, 12, '#a89a7c') + flag(70, 30, ['#006c35', '#006c35'], 24, 15) +
-    `<path d="M108 74 L132 104 H300 L316 74Z" fill="#59626e"/>` + rect(150, 64, 120, 10, '#7d8691') + rect(178, 42, 64, 22, '#8b939d') + windows(184, 48, 5, 1, 12, 0, 7, 6, '#2c3440') +
-    rect(206, 22, 4, 20, '#444') + rect(196, 26, 24, 3, '#444') + `<path d="M150 64 L124 56" stroke="#444" stroke-width="4"/>` +
-    smoke(250, 30, .7) + flame(262, 70, .8) + `<path d="M108 106 Q200 98 316 106" stroke="#d8e8f0" stroke-width="2" fill="none"/>`,
+  navalBase: () => sky('s19', '#e9c99b', '#f6ead6') + sun(270, 30, 14, '#f3a64a') + rect(0, 88, W, 42, '#3c7a96') +
+    `<path d="M0 88 H120 V100 H0Z" fill="#c9b48e"/>` + rect(20, 64, 50, 24, '#d8cdb6') + rect(30, 52, 10, 12, '#a89a7c') + flag(78, 46, ['#006c35', '#006c35'], 22, 14) +
+    `<path d="M140 92 L156 110 H292 L304 92Z" fill="#6b7480"/>` + rect(196, 74, 56, 18, '#8b939d') + rect(216, 58, 14, 16, '#8b939d') + rect(222, 44, 3, 14, '#555') +
+    `<path d="M246 74 l18 -6" stroke="#555" stroke-width="3"/>` + smoke(232, 36, .55),
 
   homecoming: () => sky('s20', '#8fc1e6', '#e8f1f6') + sun(290, 82, 12, '#f9d06b') + rect(0, 104, W, 26, '#9a9a8e') +
     `<g transform="translate(118 46) rotate(-6) scale(.95)"><path d="M-70 0 Q-74 -7 -60 -8 H54 Q70 -6 74 0 Q70 6 54 7 H-60 Q-74 6 -70 0Z" fill="#f4f4f4" stroke="#7a8794"/><path d="M-10 -6 L-34 -32 H-22 L14 -6Z M-10 6 L-30 26 H-18 L14 6Z" fill="#c9d2dc" stroke="#7a8794"/><path d="M-66 -6 L-74 -24 H-64 L-52 -7Z" fill="#c9d2dc"/>${windows(-44, -3, 9, 1, 10, 0, 5, 4, '#4a6a8a')}</g>` +
