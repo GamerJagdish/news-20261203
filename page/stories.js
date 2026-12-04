@@ -55,5 +55,5 @@ window.DAY = {
   pins: [[1, 30.5, 50.5], [3, -150, 0], [4, 77.2, 28.6], [5, -98, 39], [6, -77, 38.9], [7, 34.4, 31.4], [8, 84, 28], [9, 46, 24.5], [10, 117.7, 39], [11, 38.7, 9], [12, -66.9, 10.5], [13, -20, 8]],
   mapnote: 'Pins = story numbers · 2 is global · 13 = flyby',
   excluded: 'Copernicus “November past 2°C” estimate (1 Dec) · Kyiv strike on German embassy (2 Dec) · Senegal–Mauritania boat deaths (1 Dec) · Kim Keon Hee’s term upheld (19 Nov) · China space-weapon test report (1 Dec) · Buffett’s death (1 Dec) · Kim back in Pyongyang (4 Dec)',
-  legend: '<span><b>OFFICIAL</b> government, court, agency or UN · <b>CONFIRMED</b> 2+ outlets · <b>REPORTED</b> one outlet · <b>CLAIM</b> one side, unverified</span><span>All 35 happened or were first reported on Thu 3 Dec 2026 (local time). Scenes are drawn.</span>',
+  legend: '<span><b>OFFICIAL</b> govt, court, agency, UN · <b>CONFIRMED</b> 2+ outlets · <b>REPORTED</b> one outlet · <b>CLAIM</b> one side</span><span>All 35 were reported on Thu 3 Dec 2026 by the outlets named; none is a forecast. Scenes are drawn.</span>',
 };
