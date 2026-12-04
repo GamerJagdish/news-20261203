@@ -37,15 +37,15 @@
   .card h2 { font: 700 15.5px/17.5px Georgia, serif; color: #111827; margin: 3px 0 3px; }
   .card p { font: 400 11.4px/14px 'Segoe UI', Arial, sans-serif; color: #2f3644; }
   .card .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding-top: 4px; }
-  .card .src { font: 600 10px/12px 'Segoe UI', Arial, sans-serif; color: #5b6271; }
+  .card .src { font: 600 10.5px/12px 'Segoe UI', Arial, sans-serif; color: #5b6271; }
   .tag { font: 800 9.5px/11px 'Segoe UI', Arial, sans-serif; color: #fff; padding: 2px 5px; border-radius: 2px; letter-spacing: .4px; }
   .t-OFFICIAL { background: #1d4e89; }
   .t-CONFIRMED { background: #23774a; }
   .t-REPORTED { background: #b8741a; }
   .t-CLAIM { background: #fff; color: #b3261e; border: 1px dashed #b3261e; }
 
-  #leads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; height: 238px; }
-  #leads .art { height: 112px; }
+  #leads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; height: 246px; }
+  #leads .art { height: 120px; }
   #leads h2 { font-size: 21px; line-height: 23px; }
   #leads p { font-size: 12.6px; line-height: 15.5px; }
   #leads .badge { font-size: 15px; line-height: 17px; padding: 5px 10px; }
@@ -53,24 +53,24 @@
   #leads .why { font: 400 11.4px/14px 'Segoe UI', Arial, sans-serif; color: #2f3644; margin-top: 4px; }
   #leads .why b { color: #b3261e; font-weight: 800; font-size: 10.5px; letter-spacing: .4px; }
 
-  .row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; height: 166px; margin-top: 6px; }
-  .row .art { height: 66px; }
+  .row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; height: 176px; margin-top: 6px; }
+  .row .art { height: 76px; }
 
   /* lower band */
-  #lower { display: grid; grid-template-columns: 262px 1fr; gap: 7px; margin-top: 6px; height: 190px; }
+  #lower { display: grid; grid-template-columns: 262px 1fr; gap: 7px; margin-top: 6px; height: 172px; }
   .panel { background: #fffdf8; border: 1px solid #d6cbb6; border-radius: 4px; overflow: hidden; position: relative; }
   .panel .hd { background: #14233f; color: #fff; font: 800 11.5px/20px 'Segoe UI', Arial, sans-serif; letter-spacing: .8px; padding: 0 9px; text-transform: uppercase; display: flex; justify-content: space-between; }
   .panel .hd span { color: #f3c14c; }
   #map svg { display: block; }
   #map .cap { position: absolute; left: 8px; bottom: 4px; font: 500 10px/12px 'Segoe UI', Arial; color: #4a5160; }
   #also ul { list-style: none; columns: 2; column-gap: 14px; padding: 4px 9px 0; }
-  #also li { display: flex; align-items: baseline; gap: 6px; font: 400 11.6px/13px 'Segoe UI', Arial, sans-serif; color: #1f2633; padding: 0; border-bottom: 1px dotted #d6cbb6; break-inside: avoid; white-space: nowrap; }
+  #also li { display: flex; align-items: baseline; gap: 6px; font: 400 13px/15.5px 'Segoe UI', Arial, sans-serif; color: #1f2633; padding: 0; border-bottom: 1px dotted #d6cbb6; break-inside: avoid; white-space: nowrap; }
   #also li span { overflow: hidden; text-overflow: ellipsis; }
-  #also li i { font-style: normal; font: 800 9.2px/12px 'Segoe UI', Arial; color: #b3261e; letter-spacing: .2px; min-width: 56px; text-transform: uppercase; }
-  #also li em { font-style: normal; margin-left: auto; font: 600 8.6px/12px 'Segoe UI', Arial; color: #6a7080; white-space: nowrap; padding-left: 3px; }
+  #also li i { font-style: normal; font: 800 10px/12px 'Segoe UI', Arial; color: #b3261e; letter-spacing: .2px; min-width: 66px; text-transform: uppercase; }
+  #also li em { font-style: normal; margin-left: auto; font: 600 9.6px/12px 'Segoe UI', Arial; color: #6a7080; white-space: nowrap; padding-left: 3px; }
   #also ul { padding-top: 3px; column-gap: 12px; }
 
-  #check { margin-top: 5px; background: #fbe9e5; border: 1px solid #e2a39a; border-radius: 3px; padding: 3px 8px; font: 400 11px/14px 'Segoe UI', Arial, sans-serif; color: #3b2a2a; }
+  #check { margin-top: 5px; background: #fbe9e5; border: 1px solid #e2a39a; border-radius: 3px; padding: 3px 8px; font: 400 11.5px/14px 'Segoe UI', Arial, sans-serif; color: #3b2a2a; }
   #check b { color: #b3261e; font-weight: 800; letter-spacing: .4px; }
   #legend { display: flex; justify-content: space-between; font: 500 10px/13px 'Segoe UI', Arial, sans-serif; color: #4a5160; margin-top: 3px; }
   #legend b { color: #1c2230; }
@@ -280,13 +280,13 @@ function build(D) {
   document.getElementById('alsolist').innerHTML = D.also.map((a) => `<li><i>${a.r}</i><span>${a.t}</span><em>${a.s}</em></li>`).join('');
   document.getElementById('morecount').textContent = `${D.also.length} more stories · ${D.also.length + 13} in all`;
   document.getElementById('pins').textContent = '1–13';
-  document.getElementById('check').innerHTML = `<b>DATE CHECK · NOT 3 DECEMBER, SO LEFT OUT:</b> ${D.excluded}`;
+  document.getElementById('check').innerHTML = `<b>DATE CHECK · LEFT OUT, NOT 3 DEC:</b> ${D.excluded}`;
   document.getElementById('legend').innerHTML = D.legend;
   drawMap(D);
 }
 /* Equirectangular world map: land as a few simplified continent outlines, pins at story locations. */
 function drawMap(D) {
-  const w = 260, h = 168, X = (lon) => (lon + 170) / 345 * w, Y = (lat) => (78 - lat) / 135 * h;
+  const w = 260, h = 150, X = (lon) => (lon + 170) / 345 * w, Y = (lat) => (78 - lat) / 135 * h;
   const poly = (pts) => 'M' + pts.map(([lo, la]) => `${X(lo).toFixed(1)} ${Y(la).toFixed(1)}`).join(' L') + 'Z';
   const land = [
     [[-168, 66], [-140, 70], [-95, 72], [-75, 62], [-55, 52], [-66, 44], [-80, 31], [-81, 25], [-97, 26], [-97, 18], [-87, 15], [-78, 8], [-105, 20], [-117, 32], [-125, 48], [-140, 60], [-160, 58]],
